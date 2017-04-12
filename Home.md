@@ -1,0 +1,24 @@
+#Tim Duncan tribute page for FreeCodeCamp  
+
+## typography
+*fonts I'm looking at*  
+
+
+**Josefin Sans**
+![Josefin Sans](#image-of-the-font)  
+
+**Josefin Slab**
+![Josefin Slab](#image-of-the-font)  
+![Semplicita](#image-of-the-font)  
+![Cocomat](#image-of-the-font)  
+![Copasetic](#image-of-the-font)  
+![Quicksand](#image-of-the-font)  
+![Amstel Heavy NF](#image-of-the-font)  
+![Raconteur NF](http://il.static.1001fonts.net/r/a/raconteur-nf-font-3-big.png)  
+![Labyrinth NF](http://il.static.1001fonts.net/l/a/labyrinth-font-2-big.png)  
+![Parisish](http://il.static.1001fonts.net/p/a/parisish-font-4-big.png)  
+![Limelight](http://il.static.1001fonts.net/l/i/limelight-font-3-big.png)  
+![Grenadier](http://il.static.1001fonts.net/g/r/grenadier-font-2-big.png)  
+![Park Lane NF](http://il.static.1001fonts.net/p/a/parklane-font-2-big.png)  
+![Betty Noir](http://il.static.1001fonts.net/b/e/betty-noir-font-2-big.png)  
+![Engebrechtre font family](http://il.static.1001fonts.net/e/n/engebrechtre-font-8-big.png)  
