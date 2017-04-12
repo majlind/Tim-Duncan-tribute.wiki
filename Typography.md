@@ -29,3 +29,25 @@
 ![Betty Noir](http://il.static.1001fonts.net/b/e/betty-noir-font-2-big.png)  
 **Engebrechtre**
 ![Engebrechtre font family](http://il.static.1001fonts.net/e/n/engebrechtre-font-8-big.png)  
+
+**Bittersweet MF**
+![
+**Peignot Regular**
+![
+**Herald Square**
+![
+**Odalisque NF**
+![
+**Rialto**
+![
+**FashionVictim**
+![
+**Indochine NF**
+![
+**Nickodemius Extremius**
+![
+**Orion Radio NF**
+![
+**Speedball**
+![
+**
