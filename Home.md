@@ -14,7 +14,10 @@
 ![Copasetic](#image-of-the-font)  
 ![Quicksand](#image-of-the-font)  
 ![Amstel Heavy NF](#image-of-the-font)  
+
+**Raconteur NF**
 ![Raconteur NF](http://il.static.1001fonts.net/r/a/raconteur-nf-font-3-big.png)  
+**Labyrinth NF**  
 ![Labyrinth NF](http://il.static.1001fonts.net/l/a/labyrinth-font-2-big.png)  
 ![Parisish](http://il.static.1001fonts.net/p/a/parisish-font-4-big.png)  
 ![Limelight](http://il.static.1001fonts.net/l/i/limelight-font-3-big.png)  
