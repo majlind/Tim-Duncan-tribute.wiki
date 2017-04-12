@@ -1,20 +1,21 @@
-#Tim Duncan tribute page for FreeCodeCamp  
+# Tim Duncan tribute page for FreeCodeCamp  
 
-## typography
-*fonts I'm looking at*  
-
+## typography (fonts I'm looking at)
 
 **Josefin Sans**
 ![Josefin Sans](#image-of-the-font)  
-
 **Josefin Slab**
 ![Josefin Slab](#image-of-the-font)  
+**Semplicita**
 ![Semplicita](#image-of-the-font)  
+**Cocomat**
 ![Cocomat](#image-of-the-font)  
+**Copasetic**
 ![Copasetic](#image-of-the-font)  
+**Quicksand**
 ![Quicksand](#image-of-the-font)  
+**Amstel Heavy NF**
 ![Amstel Heavy NF](#image-of-the-font)  
-
 **Raconteur NF**
 ![Raconteur NF](http://il.static.1001fonts.net/r/a/raconteur-nf-font-3-big.png)  
 **Labyrinth NF**  
